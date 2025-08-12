@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "TikTok Sans", sans-serif;
+}
+
+.nav-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 40px;
+    background-color: #E5E8EB;
+    height: 80px;
+}
+.logo{
+    display: flex;
+    column-gap: 22px;
+    padding: 0;
+}
+.logo i{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0D141C;
+    font-size: 20px;
+}
+.main-name{
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 23px;
+    color: #0D141C;
+}
+.right-bar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 32px;
+
+}
+.barsearch{
+    position: relative;
+}
+.barsearch i{
+    position: absolute;
+    left: 6px;
+    top: 29%;
+    color: #5C738A;
+    
+}
+.barsearch input{
+    padding: 10px 20px 10px 35px ;
+    border: none;
+    background-color: #dfe0e2;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #485b6e;
+}
+.barsearch input:focus{
+    outline: none;
+    border: 2px solid #e3e4e6;
+}
+
+
+.main-body {
+    display: flex;
+    padding: 20px 40px;
+    gap: 60px; 
+}
+
+
+.left-body {
+    width: 220px;
+}
+
+.left-title h1 {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.friend {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.friend img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+.frienfName h2 {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.frienfName p {
+    font-size: 13px;
+    color: gray;
+}
+
+
+.right-body {
+    flex: 1;
+    padding-right: 40px;
+}
+
+.right-title h1 {
+    padding: 20px;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+
+.mid-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px auto;
+}
+
+.mid-content img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+}
+
+.mid-content h2 {
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+
+
+.settingsForm-profile {
+    width: 100%;
+    max-width: 420px; 
+    margin-top: 20px; 
+    margin-bottom: 50px; 
+}
+
+.settingsForm-profile h2 {
+    font-size: 14px;
+    font-weight: normal;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.settingsForm-profile input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    margin-bottom: 18px;
+    font-size: 14px;
+    background-color: #fff;
+}
+
+.submitBtn {
+    width: 100%;
+    background-color: #e4ecf5;
+    color: #000;
+    border: none;
+    padding: 10px 0;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+/* ===== End Section ===== */
+.EndContent {
+    margin-top: 40px !important;
+    width: 100% !important;
+}
+
+.EndTitle h2 {
+    font-size: 16px !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    margin-bottom: 20px !important;
+}
+
+/* كل البوستات */
+.postsProfile {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 15px !important; /* مسافة بين البوستات */
+}
+
+/* البوست نفسه */
+.profilePosts {
+    display: flex !important;
+    align-items: flex-start !important;
+    background: #fff !important;
+    padding: 15px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08) !important;
+    gap: 15px !important;
+}
+
+/* النصوص داخل البوست */
+.postText {
+    flex: 1 !important;
+}
+
+.postText h2 {
+    font-size: 14px !important;
+    font-weight: bold !important;
+    color: #000 !important;
+    margin-bottom: 6px !important;
+    line-height: 1.4 !important;
+}
+
+.postText p {
+    font-size: 13px !important;
+    color: #555 !important;
+    line-height: 1.5 !important;
+}
+
+/* صورة البوست */
+.postsPhoto {
+    width: 120px !important;
+    height: 80px !important;
+    object-fit: cover !important;
+    border-radius: 10px !important;
+}
+
+
+/*many of style does't work i dont know why i try to ask chat gpt but no result so I made enough
+and I will wait for the next session to see how this project will be made thx*/ 
+
+
+
+
